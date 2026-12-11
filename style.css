@@ -1,0 +1,138 @@
+body{
+    background-color: #000;
+}
+nav{
+    border: 2px solid #07c440;
+    width: 100%;
+    border-radius: 20px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    display: none;
+    
+}
+.a{
+    text-decoration: none;
+}
+.h2{
+    color: #ffffff;
+    margin-left: 20px;
+    width: 80px;
+    height: 30px;
+    text-align: center;
+    display: inline;
+    font-size: 1.5em;
+    margin-bottom: auto;
+    padding: 20px;
+}
+.a2{
+    text-decoration: none;
+}
+.h2_1{
+    display: inline;
+    width: 80px;
+    height: 30px;
+    margin-left: 100px;
+    font-size: 1.5em;
+    color: #ffffff;
+}
+.a3{
+    text-decoration: none;
+}
+.h2_2{
+    display: inline;
+    width: 80px;
+    height: 30px;
+    margin-left: 180px;
+    font-size: 1.5em;
+    color: #ffffff;
+}
+.h1{
+    color: #ffffff;
+    margin-left: 400px
+}
+/*Mobie*/
+@media (max-width: 600px) {
+    .nav1{
+         display: flex;
+         align-items: center;
+    }
+    #nav1_h2_1{
+        margin-left: 10px;
+        font-size: 20px;
+
+      
+    }
+    #nav1_h2_2{
+        margin-left: 50px;
+        font-size: 20px;
+        
+    }
+    #nav1_h2_3{
+        margin-left: 60px;
+        font-size: 20px;
+        
+    }
+    #nav1_h1_1{
+        color: #ffffff;
+        margin-left: 60px;
+    }
+}
+/*DEsktop*/
+@media (min-width: 900px) {
+    .nav2{
+        display: flex;
+        align-items: center;
+    }
+    #nav2_h2_1{
+        margin-left: 20px;
+        font-size: 30px;
+    }
+    #nav2_h2_2{
+        margin-left: 100px;
+        font-size: 30px;
+    }
+    #nav2_h2_3{
+        margin-left: 120px;
+        font-size: 30px;
+    }
+    #nav2_h1_2{
+        color: #ffffff;
+        margin-left: 250px;
+    }
+}
+.row {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.row img {
+    width: 600px;
+}
+.text {
+    text-align: center;
+}
+.text h2 {
+    font-size: 48px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+.text p {
+    font-size: 24px;
+    line-height:  1.8;
+    color: #ffffff;
+}
+ @media (max-width: 600px) {
+    #row2{
+        flex-direction: column;
+    }
+    #row2 img {
+        width: 250px;
+    }
+    #text2 h2 {
+        font-size: 32px;
+    }
+    #text2 p {
+        font-size: 16px;
+    }
+ }
